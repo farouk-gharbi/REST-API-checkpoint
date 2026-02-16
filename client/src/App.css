@@ -1,0 +1,16 @@
+h1{
+  color: blue;
+  font-size: 50px;
+  text-align: center;
+  padding-top: 50px;
+
+}
+#h1{
+  margin: 10px;
+  border-radius: 20px;
+}
+.contactCard{
+  display: inline-block;
+  margin-top: 50px;
+  margin-left: 500px
+}
